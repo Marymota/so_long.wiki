@@ -32,5 +32,12 @@ Started by following the tutorial "Getting started with the minilibx" by Aurelie
      Read Map
         Get map height and width
         Convert it to a string
+        
+     Draw board
+        For each different character in the board print the respective image (0: path, 1: walls, P: player, C: collectibles.. etc) 
+           Pass the path to the asset 'relative_path'
+           mlx_xpm_file_to_image()
+           mlx_put_image_to_window() 
+
     
   
